@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pagamento Pix - Compra Rápida</title>
+  <style>
+    * {margin:0;padding:0;box-sizing:border-box;}
+    body {
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .container {
+      background: white;
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+      max-width: 400px;
+      width: 100%;
+      text-align: center;
+    }
+    .product-image {
+      width: 150px;
+      height: 150px;
+      border-radius: 15px;
+      object-fit: cover;
+      margin-bottom: 20px;
+      border: 3px solid #f0f0f0;
+    }
+    .product-title {
+      font-size: 24px;
+      font-weight: bold;
+      color: #333;
+      margin-bottom: 10px;
+    }
+    .product-description {
+      color: #666;
+      margin-bottom: 20px;
+      line-height: 1.5;
+    }
+    .price {
+      font-size: 32px;
+      font-weight: bold;
+      color: #ff6a00;
+      margin-bottom: 30px;
+    }
+    .buy-button {
+      background: linear-gradient(45deg, #ff6a00, #ff8c00);
+      color: white;
+      border: none;
+      padding: 20px 40px;
+      font-size: 18px;
+      font-weight: bold;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      width: 100%;
+      box-shadow: 0 10px 20px rgba(255, 106, 0, 0.3);
+    }
+    .buy-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 15px 30px rgba(255, 106, 0, 0.4);
+    }
+    .buy-button:active {
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img class="product-image" src="https://store-images.s-microsoft.com/image/apps.8453.13655054093851568.4a371b72-2ce8-4bdb-9d83-be49894d3fa0.7f3687b9-847d-4f86-bb5c-c73259e2b38e" alt="Produto">
+    <h1 class="product-title">🔞 GRUPO DAS NOVINHAS VIP</h1>
+    <p class="product-description">Pagamento rápido e seguro via Pix.</p>
+    <div class="price">R$ 9,90</div>
+
+    <button id="pixButton" class="buy-button">PAGAR COM PIX</button>
+  </div>
+
+  <script>
+    document.getElementById('pixButton').addEventListener('click', () => {
+      // Redireciona direto para o WhatsApp após o clique
+      window.location.href = 'https://go.pepperpay.com.br/brzgj';
+    });
+  </script>
+</body>
+</html>
